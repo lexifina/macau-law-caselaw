@@ -1,0 +1,1 @@
+Built by Lexifina's mocaselaw scripts: fetch.py walks the courts' judgment search on www.court.gov.mo (Pesquisa de acórdãos) court by court and year by year, then reads each decision's full-text page (/sentence/zh/<id>, /sentence/pt/<id>); build.py writes one file and one commit per decision in decision-date order and leaves out protected cases.
