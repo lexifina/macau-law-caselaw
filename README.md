@@ -6,4 +6,4 @@ Decisions of the courts of the Macao Special Administrative Region as the courts
 
 Cases concerning minors, family matters, sexual offences, health (incapacity, mental illness) or asylum are left out.
 
-Currently: 318 decisions from 2000-02-02 to 2003-04-23 (1.7% of the 18,238 distinct decisions the courts' judgment search lists); Tribunal de Última Instância 53, Tribunal de Segunda Instância 265; 20 held back as protected.
+Currently: 3,696 decisions from 2000-02-02 to 2011-04-14 (20.3% of the 18,238 distinct decisions the courts' judgment search lists); Tribunal de Última Instância 387, Tribunal de Segunda Instância 3,305, Tribunal Judicial de Base 4; 163 held back as protected.
